@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import "@fontsource-variable/plus-jakarta-sans";
+
+@theme {
+  --font-sans:
+    "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --color-premium-orange: #ff5c35;
+  --color-premium-black: #111111;
+  --color-premium-gray: #f8f8f8;
+  --color-premium-gray-dark: #666666;
+  --color-premium-gray-light: #f0f0f0;
+
+  --radius-3xl: 2rem;
+  --radius-4xl: 2.5rem;
+
+  --shadow-premium: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+:root {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  @apply bg-premium-gray text-premium-black antialiased;
+}
+
+.premium-card {
+  @apply bg-white rounded-4xl shadow-premium p-8;
+}
+
+.premium-input {
+  @apply w-full px-6 py-4 bg-premium-gray rounded-2xl border-none focus:ring-2 focus:ring-premium-orange outline-none transition-all;
+}
+
+.premium-button {
+  @apply px-8 py-4 bg-premium-orange text-white font-bold rounded-2xl hover:brightness-110 transition-all active:scale-95;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}

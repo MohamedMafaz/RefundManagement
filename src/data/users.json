@@ -1,0 +1,20 @@
+[
+  {
+    "username": "mafaz",
+    "displayName": "Mafaz",
+    "password": "password123",
+    "role": "Refund Administrator"
+  },
+  {
+    "username": "ashok",
+    "displayName": "Ashok Kumar",
+    "password": "password123",
+    "role": "Admin"
+  },
+  {
+    "username": "fahamidha",
+    "displayName": "Fahamidha",
+    "password": "password123",
+    "role": "Moderator"
+  }
+]
